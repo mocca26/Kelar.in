@@ -1,0 +1,6 @@
+{
+  "name": "Kelar.in — Campus Express",
+  "description": "Platform belanja ATK, bahan maket, dan layanan cetak kilat terintegrasi untuk mahasiswa kampus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
